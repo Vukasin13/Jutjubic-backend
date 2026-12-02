@@ -46,6 +46,6 @@ Requires Java 17, PostgreSQL (database `jutjubic`), RabbitMQ and FFmpeg installe
 
 ## Authors
 
-**Vukašin** – [@Vukasin13](https://github.com/Vukasin13)
-**Pavle** – [@c4ps63](https://github.com/c4ps63)
-**Luka** – [@sanacev](https://github.com/stanacev)
+- **Vukašin** – [@Vukasin13](https://github.com/Vukasin13)
+- **Pavle** – [@c4ps63](https://github.com/c4ps63)
+- **Luka** – [@sanacev](https://github.com/stanacev)
